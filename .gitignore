@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data / images
+*.jpg
+*.jpeg
+*.png
+*.csv
+*.npz
+
+# OS
+.DS_Store
+Thumbs.db
